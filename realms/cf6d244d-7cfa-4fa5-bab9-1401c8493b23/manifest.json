@@ -1,149 +1,9 @@
 {
   "artifacts": [
     {
-      "destination": "SKILL.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/SKILL.md"
-    },
-    {
-      "destination": "in-app-capture-and-evidence-policy.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/in-app-capture-and-evidence-policy.md"
-    },
-    {
-      "destination": "library-mcp-semantic-action-pitfall.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/library-mcp-semantic-action-pitfall.md"
-    },
-    {
-      "destination": "library-semantic-click-scroll-pitfalls.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/library-semantic-click-scroll-pitfalls.md"
-    },
-    {
-      "destination": "mission-control-agent-chat-mcp-controls.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/mission-control-agent-chat-mcp-controls.md"
-    },
-    {
-      "destination": "mission-control-current-video-proof-and-env-pinning.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/mission-control-current-video-proof-and-env-pinning.md"
-    },
-    {
-      "destination": "mission-control-direct-tab-and-delivery.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/mission-control-direct-tab-and-delivery.md"
-    },
-    {
-      "destination": "mission-control-drawer-semantic-controls-and-agent-console.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/mission-control-drawer-semantic-controls-and-agent-console.md"
-    },
-    {
-      "destination": "mission-control-exact-panel-screenshot-fallback.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/mission-control-exact-panel-screenshot-fallback.md"
-    },
-    {
-      "destination": "mission-control-harness-attachment-contract-and-ui-proof.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/mission-control-harness-attachment-contract-and-ui-proof.md"
-    },
-    {
-      "destination": "mission-control-launcher-qa-smoke-env-parity.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/mission-control-launcher-qa-smoke-env-parity.md"
-    },
-    {
-      "destination": "mission-control-persona-console-live-smoke.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/mission-control-persona-console-live-smoke.md"
-    },
-    {
-      "destination": "mission-control-screenshot-qa-lane.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/mission-control-screenshot-qa-lane.md"
-    },
-    {
-      "destination": "mission-control-semantic-shell-scroll-terminal-proof.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/mission-control-semantic-shell-scroll-terminal-proof.md"
-    },
-    {
-      "destination": "mission-control-terminal-screenshot-white-render.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/mission-control-terminal-screenshot-white-render.md"
-    },
-    {
-      "destination": "posts-algorithm-controls-visual-proof.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/posts-algorithm-controls-visual-proof.md"
-    },
-    {
-      "destination": "snipping-tool-bmp-conversion.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/snipping-tool-bmp-conversion.md"
-    },
-    {
-      "destination": "stagec-blank-visual-after-semantic-nav.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/stagec-blank-visual-after-semantic-nav.md"
-    },
-    {
-      "destination": "stagec-library-select-vs-open-contract.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/stagec-library-select-vs-open-contract.md"
-    },
-    {
-      "destination": "stagec-library-semantic-controls.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/stagec-library-semantic-controls.md"
-    },
-    {
-      "destination": "stagec-library-visual-semantic-parity.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/stagec-library-visual-semantic-parity.md"
-    },
-    {
-      "destination": "stagec-mcp-kanban-efficiency.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/stagec-mcp-kanban-efficiency.md"
-    },
-    {
-      "destination": "stagec-mcp-scroll-click-sequencing.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/stagec-mcp-scroll-click-sequencing.md"
-    },
-    {
-      "destination": "stagec-semantic-control-naming-and-page-local-tabs.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/stagec-semantic-control-naming-and-page-local-tabs.md"
-    },
-    {
-      "destination": "stagec-smoke-kubeconfig-credential-preflight.md",
-      "kind": "skill",
-      "path": "skills/launcher-mcp-operations/references/stagec-smoke-kubeconfig-credential-preflight.md"
-    },
-    {
-      "destination": "boards/board_default_ws_testv4_afb811/board.json",
-      "kind": "board",
-      "path": "store/boards/board_default_ws_testv4_afb811/board.json"
-    },
-    {
-      "destination": "boards/board_default_ws_testv4_afb811/cards/card_764bef5e4ffd42339f46f4b5bbbbe4f4.json",
-      "kind": "board_card",
-      "path": "store/boards/board_default_ws_testv4_afb811/cards/card_764bef5e4ffd42339f46f4b5bbbbe4f4.json"
-    },
-    {
       "destination": "levels/ws_testv4_afb811.json",
       "kind": "level",
       "path": "store/levels/ws_testv4_afb811.json"
-    },
-    {
-      "destination": "maps/map-hmq4lk6b00.json",
-      "kind": "map",
-      "path": "store/maps/map-hmq4lk6b00.json"
     },
     {
       "destination": "office/ws_testv4_afb811/actors/personainst_backend_dev_agent_9033415e.json",
@@ -186,9 +46,19 @@
       "path": "store/personas.yaml"
     },
     {
+      "destination": "SOUL.md",
+      "kind": "persona_prompt",
+      "path": "store/profile_files/backend-dev/SOUL.md"
+    },
+    {
       "destination": "MEMORY.md",
       "kind": "profile_memory",
       "path": "store/profile_files/backend-dev/memories/MEMORY.md"
+    },
+    {
+      "destination": "SOUL.md",
+      "kind": "persona_prompt",
+      "path": "store/profile_files/gpt-launcher/SOUL.md"
     },
     {
       "destination": "MEMORY.md",
@@ -197,7 +67,7 @@
     },
     {
       "destination": "SOUL.md",
-      "kind": "soul_overlay",
+      "kind": "persona_prompt",
       "path": "store/profile_files/neko-mission-lead-beta/SOUL.md"
     },
     {
@@ -221,7 +91,7 @@
       "path": "store/workspaces/ws_testv4_afb811.json"
     }
   ],
-  "generated_at": "2026-11-21T03:49:09.593394-05:00",
+  "generated_at": "2026-12-28T01:53:37.206994-05:00",
   "kind": "realm_sync_manifest",
   "realm_id": "cf6d244d-7cfa-4fa5-bab9-1401c8493b23",
   "schema_version": 1,

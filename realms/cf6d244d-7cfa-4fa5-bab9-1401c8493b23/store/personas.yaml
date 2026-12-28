@@ -1,7 +1,6 @@
 kind: realm_persona_config
 personas:
   backend_dev:
-    api_mode: codex_responses
     autonomy: autonomous
     display_name: Backend Dev Agent
     hermes_profile: backend-dev
@@ -11,8 +10,6 @@ personas:
     max_api_calls: 12
     max_total_tokens: 600000
     max_wall_seconds: 300.0
-    model: gpt-5.6-luna
-    provider: openai-codex
     repo_scope_label: EterniaBackend
     required_mcp_servers: []
     role: dev
@@ -29,9 +26,7 @@ personas:
       - staged-deep-audit-delivery
       - systematic-debugging
       - test-driven-development
-    system_prompt_path: ''
   dev:
-    api_mode: codex_responses
     autonomy: autonomous
     display_name: Launcher Dev Agent
     hermes_profile: gpt-launcher
@@ -41,8 +36,6 @@ personas:
     max_api_calls: 12
     max_total_tokens: 600000
     max_wall_seconds: 300.0
-    model: gpt-5.6-luna
-    provider: openai-codex
     repo_scope_label: EterniaLauncher
     required_mcp_servers: []
     role: dev
@@ -62,9 +55,7 @@ personas:
       - staged-deep-audit-delivery
       - systematic-debugging
       - test-driven-development
-    system_prompt_path: ''
   neko_mission_lead_beta:
-    api_mode: codex_responses
     autonomy: propose_only
     based_on:
       id: neko_supervisor
@@ -73,8 +64,6 @@ personas:
     hermes_profile: neko-mission-lead-beta
     include_core_context_files: false
     include_profile_memory: true
-    model: gpt-5.6-luna
-    provider: openai-codex
     role: alice_supervisor
     skills:
       - eternia-backend-tests
@@ -84,6 +73,4 @@ personas:
       - harness-runtime-model
       - staged-deep-audit-delivery
       - systematic-debugging
-    soul_overlay_path: SOUL.md
-    system_prompt_path: ''
 schema_version: 1
