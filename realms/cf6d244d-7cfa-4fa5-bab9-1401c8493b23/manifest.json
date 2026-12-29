@@ -6,24 +6,19 @@
       "path": "store/levels/ws_testv4_afb811.json"
     },
     {
+      "destination": "maps/map-hmq4lk6b00.json",
+      "kind": "map",
+      "path": "store/maps/map-hmq4lk6b00.json"
+    },
+    {
       "destination": "office/ws_testv4_afb811/actors/personainst_backend_dev_agent_9033415e.json",
       "kind": "office_actor",
       "path": "store/office/ws_testv4_afb811/actors/personainst_backend_dev_agent_9033415e.json"
     },
     {
-      "destination": "office/ws_testv4_afb811/actors/personainst_dev_agent_68b8bedc.json",
-      "kind": "office_actor",
-      "path": "store/office/ws_testv4_afb811/actors/personainst_dev_agent_68b8bedc.json"
-    },
-    {
       "destination": "office/ws_testv4_afb811/actors/personainst_dev_agent_8b319ebf.json",
       "kind": "office_actor",
       "path": "store/office/ws_testv4_afb811/actors/personainst_dev_agent_8b319ebf.json"
-    },
-    {
-      "destination": "office/ws_testv4_afb811/actors/personainst_dev_agent_f88f7aff.json",
-      "kind": "office_actor",
-      "path": "store/office/ws_testv4_afb811/actors/personainst_dev_agent_f88f7aff.json"
     },
     {
       "destination": "office/ws_testv4_afb811/actors/personainst_neko_supervisor_agent_07c76f93.json",
@@ -91,7 +86,7 @@
       "path": "store/workspaces/ws_testv4_afb811.json"
     }
   ],
-  "generated_at": "2026-12-28T01:53:37.206994-05:00",
+  "generated_at": "2026-12-28T20:50:38.863287-05:00",
   "kind": "realm_sync_manifest",
   "realm_id": "cf6d244d-7cfa-4fa5-bab9-1401c8493b23",
   "schema_version": 1,
