@@ -16,16 +16,6 @@
       "path": "store/office/ws_testv4_afb811/actors/personainst_backend_dev_agent_9033415e.json"
     },
     {
-      "destination": "office/ws_testv4_afb811/actors/personainst_dev_agent_8b319ebf.json",
-      "kind": "office_actor",
-      "path": "store/office/ws_testv4_afb811/actors/personainst_dev_agent_8b319ebf.json"
-    },
-    {
-      "destination": "office/ws_testv4_afb811/actors/personainst_neko_supervisor_agent_07c76f93.json",
-      "kind": "office_actor",
-      "path": "store/office/ws_testv4_afb811/actors/personainst_neko_supervisor_agent_07c76f93.json"
-    },
-    {
       "destination": "office/ws_testv4_afb811/office.json",
       "kind": "office",
       "path": "store/office/ws_testv4_afb811/office.json"
@@ -51,26 +41,6 @@
       "path": "store/profile_files/backend-dev/memories/MEMORY.md"
     },
     {
-      "destination": "SOUL.md",
-      "kind": "persona_prompt",
-      "path": "store/profile_files/gpt-launcher/SOUL.md"
-    },
-    {
-      "destination": "MEMORY.md",
-      "kind": "profile_memory",
-      "path": "store/profile_files/gpt-launcher/memories/MEMORY.md"
-    },
-    {
-      "destination": "SOUL.md",
-      "kind": "persona_prompt",
-      "path": "store/profile_files/neko-mission-lead-beta/SOUL.md"
-    },
-    {
-      "destination": "MEMORY.md",
-      "kind": "profile_memory",
-      "path": "store/profile_files/neko-mission-lead-beta/memories/MEMORY.md"
-    },
-    {
       "destination": "realms/cf6d244d-7cfa-4fa5-bab9-1401c8493b23.json",
       "kind": "realm",
       "path": "store/realms/cf6d244d-7cfa-4fa5-bab9-1401c8493b23.json"
@@ -86,7 +56,7 @@
       "path": "store/workspaces/ws_testv4_afb811.json"
     }
   ],
-  "generated_at": "2026-12-28T20:50:38.863287-05:00",
+  "generated_at": "2027-01-01T23:46:52.110999-05:00",
   "kind": "realm_sync_manifest",
   "realm_id": "cf6d244d-7cfa-4fa5-bab9-1401c8493b23",
   "schema_version": 1,
